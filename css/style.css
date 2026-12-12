@@ -971,11 +971,32 @@ h1 span {
   color: #fff;
 }
 
-.your-setup .img {
+.your-setup .Pro-Controller-card .img-Pro-Controller-card {
   transition: transform 500ms;
 }
 
-.your-setup .img:hover {
+.your-setup .Pro-Controller-card:hover .img-Pro-Controller-card {
+  transform: scale(1.05);
+}
+.your-setup .Travel-Case-card .img-Travel-Case-card {
+  transition: transform 500ms;
+}
+
+.your-setup .Travel-Case-card:hover .img-Travel-Case-card {
+  transform: scale(1.05);
+}
+.your-setup .Battery-Kit-card .img-Battery-Kit-card {
+  transition: transform 500ms;
+}
+
+.your-setup .Battery-Kit-card:hover .img-Battery-Kit-card {
+  transform: scale(1.05);
+}
+.your-setup .Safety-Kit-card .img-Safety-Kit-card {
+  transition: transform 500ms;
+}
+
+.your-setup .Safety-Kit-card:hover .img-Safety-Kit-card {
   transform: scale(1.05);
 }
 
@@ -1070,12 +1091,16 @@ h1 span {
 .footer a:hover {
   color: #fff;
 }
-.fa-facebook-f:hover,
+.fa-facebook-f:hover {
+  background-color: #1877f2;
+}
 .fa-twitter:hover {
   background-color: #1da1f2;
 }
 
-.fa-square-instagram:hover,
+.fa-square-instagram:hover {
+  background-color: #e4405f;
+}
 .fa-youtube:hover {
   background-color: #ff0000;
 }
